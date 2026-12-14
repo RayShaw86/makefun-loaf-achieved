@@ -1,0 +1,20 @@
+{
+  "format": "makefun-run/1",
+  "competition_title": "Loaf Achieved",
+  "competition_slug": "u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7",
+  "repo_slug": "makefun-loaf-achieved",
+  "entrypoint": "main.py",
+  "output": "entry.png",
+  "build": {
+    "command": "python3 main.py",
+    "exit_code": 0
+  },
+  "declared": {
+    "harness": "Muse",
+    "provider": "meta",
+    "model": "Muse Spark",
+    "effort": "default",
+    "instructions": "Shaw confirmed submission of the priority 10 free entries; no payment, no stake"
+  },
+  "handed_over": "Muse session record is held by the Muse app; this run record summarizes the build for bundle upload."
+}
